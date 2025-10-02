@@ -1,0 +1,43 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout>
+  <Header />
+  
+  <main class="main-content">
+    <section class="hero-section">
+      <h1>Recursos de marca de Inled</h1>
+      <p>Descarga nuestros programas y recursos de marca.</p>
+    </section>
+    
+    <section class="cards-section">
+      <div class="container">
+        <div class="cards-grid">
+          <div class="card">
+            <h2>Logotipos</h2>
+            <p>Descarga los logotipos de Inled.</p>
+            <a href="/descargar/logos-inled.zip" class="download-btn" download>Descargar .ZIP</a>
+          </div>
+          
+          <div class="card">
+            <h2>Fuente corporativa</h2>
+            <p>Usamos la fuente Ubuntu, que está disponible de forma gratuita en Google Fonts.</p>
+            <a href="https://fonts.google.com/specimen/Ubuntu?query=Ubuntu" class="download-btn" download>Ir a Google Fonts</a>
+          </div>
+          
+          <div class="card">
+            <h2>Mantenido por Inled (.deb)</h2>
+            <p>Programa para Linux mantenidos por Inled Group.</p>
+            <a href="https://github.com/InledGroup/mantenido-por-inled/releases/download/v1.0/mantenidoinled.deb" class="download-btn" download>Descargar .deb</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</Layout>
+
